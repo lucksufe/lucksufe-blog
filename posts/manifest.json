@@ -1,5 +1,31 @@
 [
   {
+    "id": "quant-insight-2026-11-30",
+    "title": "量化研判 2026-11-30 | 观望 | STRUCTURAL",
+    "date": "2026-11-30",
+    "tags": [
+      "股市",
+      "量化",
+      "研判"
+    ],
+    "summary": "观望 | STRUCTURAL | 金融、红利、宽基领涨 | 模型:金融、红利、港股",
+    "draft": false,
+    "timestamp": 1796048004099
+  },
+  {
+    "id": "stock-insight-2026-11-30",
+    "title": "权重股研判 2026-11-30 | 小额建仓 | STRUCTURAL",
+    "date": "2026-11-30",
+    "tags": [
+      "股市",
+      "量化",
+      "权重股分析"
+    ],
+    "summary": "小额建仓 | STRUCTURAL | 盐湖股份、天赐材料、澜起科技领涨 | 模型:东方财富、西部矿业、厦门钨业",
+    "draft": false,
+    "timestamp": 1796048004099
+  },
+  {
     "id": "quant-insight-2026-11-27",
     "title": "量化研判 2026-11-27 | 持有 | STRUCTURAL",
     "date": "2026-11-27",
