@@ -156,6 +156,67 @@ a:hover {
   border-color: var(--tag-active);
 }
 
+/* Sidebar pills: keep the hide button aligned with the label */
+.tag-list .tag-pill {
+  display: inline-flex;
+  align-items: center;
+}
+
+.tag-hide {
+  border: 0;
+  background: none;
+  padding: 0 0 0 5px;
+  margin: 0;
+  font: inherit;
+  line-height: 1;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.tag-pill:hover .tag-hide,
+.tag-pill.active .tag-hide {
+  opacity: 0.65;
+}
+
+.tag-hide:hover {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .tag-hide { opacity: 0.55; }
+}
+
+/* Hidden-by-default tag group */
+.tag-group {
+  flex-basis: 100%;
+  margin-top: 14px;
+}
+
+.tag-group-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+
+.tag-pill-hidden {
+  background: transparent;
+  border-style: dashed;
+  opacity: 0.6;
+}
+
+.tag-pill-hidden:hover {
+  opacity: 1;
+}
+
+.tag-hide-mark {
+  margin-right: 3px;
+  opacity: 0.8;
+}
+
 /* ===== Search & Pagination ===== */
 .search-bar {
   margin-bottom: 20px;

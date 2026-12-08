@@ -386,6 +386,7 @@
       $('cfg-fontsize').value = cfg.fontSize || '16';
       $('cfg-show-rss').checked = cfg.showRss !== false;
       $('cfg-lang').value = cfg.lang || 'zh';
+      $('cfg-hiddentags').value = (cfg.hiddenTags || []).join(', ');
     } catch (e) {
       settingsStatus.textContent = t('status.loadingFailed') + ': ' + e.message;
       settingsStatus.className = 'status-msg error';
@@ -409,6 +410,7 @@
       fontSize: $('cfg-fontsize').value,
       showRss: $('cfg-show-rss').checked,
       lang: $('cfg-lang').value,
+      hiddenTags: $('cfg-hiddentags').value.split(',').map(s => s.trim()).filter(Boolean),
     };
     settingsStatus.textContent = t('status.saving');
     settingsStatus.className = 'status-msg';

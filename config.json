@@ -5,5 +5,6 @@
   "font": "system-ui",
   "fontSize": "16",
   "showRss": false,
-  "lang": "zh"
+  "lang": "zh",
+  "hiddenTags": ["股市"]
 }

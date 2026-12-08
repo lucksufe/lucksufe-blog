@@ -7,25 +7,70 @@
   const pageInfo = document.getElementById('page-info');
 
   const PER_PAGE = 10;
+  const VISIBILITY_KEY = 'tag_visibility';
   let allPosts = [];
   let activeTag = null;
   let searchQuery = '';
   let currentPage = 0;
+  // Tags hidden by default (from config.json) and per-visitor overrides
+  // stored in localStorage: { tag: true } means the visitor chose to show it,
+  // { tag: false } means they chose to hide it.
+  let defaultHiddenTags = [];
+  let visibilityOverrides = {};
 
   async function init() {
-    try {
-      const res = await fetch('posts/manifest.json');
-      allPosts = (await res.json()).filter(p => !p.draft);
-    } catch {
+    const [posts, cfg] = await Promise.all([loadPosts(), loadConfig()]);
+    if (!posts) {
       postListEl.innerHTML = `<div class="empty-state"><p>${t('status.loadingFailed')}</p></div>`;
       return;
     }
+    allPosts = posts;
+    defaultHiddenTags = Array.isArray(cfg.hiddenTags) ? cfg.hiddenTags : [];
+    try { visibilityOverrides = JSON.parse(localStorage.getItem(VISIBILITY_KEY)) || {}; } catch { visibilityOverrides = {}; }
     renderTags();
     renderPosts();
   }
 
+  async function loadPosts() {
+    try {
+      const res = await fetch('posts/manifest.json');
+      return (await res.json()).filter(p => !p.draft);
+    } catch {
+      return null;
+    }
+  }
+
+  async function loadConfig() {
+    try {
+      const res = await fetch('config.json');
+      return await res.json();
+    } catch {
+      return {};
+    }
+  }
+
+  function isTagHidden(tag) {
+    if (Object.prototype.hasOwnProperty.call(visibilityOverrides, tag)) return !visibilityOverrides[tag];
+    return defaultHiddenTags.includes(tag);
+  }
+
+  function setTagHidden(tag, hidden) {
+    visibilityOverrides[tag] = !hidden;
+    try { localStorage.setItem(VISIBILITY_KEY, JSON.stringify(visibilityOverrides)); } catch {}
+  }
+
+  function getHiddenTagSet() {
+    const allTags = [...new Set(allPosts.flatMap(p => p.tags))];
+    return new Set(allTags.filter(isTagHidden));
+  }
+
   function getFiltered() {
     let posts = allPosts;
+    const hiddenSet = getHiddenTagSet();
+
+    if (hiddenSet.size > 0) {
+      posts = posts.filter(p => !p.tags.some(tag => hiddenSet.has(tag)));
+    }
 
     if (activeTag) {
       posts = posts.filter(p => p.tags.includes(activeTag));
@@ -53,13 +98,71 @@
     allPill.addEventListener('click', () => { activeTag = null; currentPage = 0; renderTags(); renderPosts(); });
     tagListEl.appendChild(allPill);
 
-    allTags.forEach(tag => {
-      const pill = document.createElement('span');
-      pill.className = 'tag-pill' + (activeTag === tag ? ' active' : '');
-      pill.textContent = tag;
-      pill.addEventListener('click', () => { activeTag = activeTag === tag ? null : tag; currentPage = 0; renderTags(); renderPosts(); });
-      tagListEl.appendChild(pill);
+    allTags.filter(tag => !isTagHidden(tag)).forEach(tag => {
+      tagListEl.appendChild(makeVisiblePill(tag));
     });
+
+    const hiddenTags = allTags.filter(isTagHidden);
+    if (hiddenTags.length > 0) {
+      const group = document.createElement('div');
+      group.className = 'tag-group';
+
+      const label = document.createElement('div');
+      label.className = 'tag-group-label';
+      label.textContent = t('tag.hidden');
+      group.appendChild(label);
+
+      const list = document.createElement('div');
+      list.className = 'tag-list';
+      hiddenTags.forEach(tag => list.appendChild(makeHiddenPill(tag)));
+      group.appendChild(list);
+
+      tagListEl.appendChild(group);
+    }
+  }
+
+  function makeVisiblePill(tag) {
+    const pill = document.createElement('span');
+    pill.className = 'tag-pill' + (activeTag === tag ? ' active' : '');
+    pill.appendChild(document.createTextNode(tag));
+
+    const hideBtn = document.createElement('button');
+    hideBtn.className = 'tag-hide';
+    hideBtn.type = 'button';
+    hideBtn.title = t('tag.hide');
+    hideBtn.setAttribute('aria-label', t('tag.hide'));
+    hideBtn.textContent = '×';
+    hideBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      setTagHidden(tag, true);
+      if (activeTag === tag) activeTag = null;
+      currentPage = 0;
+      renderTags();
+      renderPosts();
+    });
+    pill.appendChild(hideBtn);
+
+    pill.addEventListener('click', () => { activeTag = activeTag === tag ? null : tag; currentPage = 0; renderTags(); renderPosts(); });
+    return pill;
+  }
+
+  function makeHiddenPill(tag) {
+    const pill = document.createElement('span');
+    pill.className = 'tag-pill tag-pill-hidden';
+    pill.title = t('tag.show');
+    const mark = document.createElement('span');
+    mark.className = 'tag-hide-mark';
+    mark.textContent = '⊘';
+    pill.appendChild(mark);
+    pill.appendChild(document.createTextNode(tag));
+    pill.addEventListener('click', () => {
+      setTagHidden(tag, false);
+      activeTag = tag;
+      currentPage = 0;
+      renderTags();
+      renderPosts();
+    });
+    return pill;
   }
 
   function renderPosts() {
