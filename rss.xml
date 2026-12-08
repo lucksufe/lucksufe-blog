@@ -5,6 +5,12 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>Ray Dalio 最新警告：股市正接近 1929 和 2000 年泡沫水平，但真正的危机已经“越过不可回头点”</title>
+      <link>post.html?id=ray-dalio-最新警告股市正接近-1929-和-2000-年泡沫水平但真正的危机已经越过不可回头点</link>
+      <description>亿万富翁投资者、桥水基金创始人 Ray Dalio 最近在 Bloomberg Television 采访中发出双重警告：一边是美国股市正接近历史上两次最著名崩盘前的泡沫水平；另一边，一场由债务驱动的危机已经越过“不可回头点”。</description>
+      <pubDate>2026-12-08</pubDate>
+    </item>
+    <item>
       <title>红利检验相关</title>
       <link>post.html?id=不是失去的十年而是58年的l型长尾中国债务周期后期的复苏时间表</link>
       <description>**FCF覆盖率与支付率**回答“红利是否可持续”，**有息负债同步性与板块利率敏感性**回答“利率变化如何传导到不同板块”，而**红利与科技的驱动逻辑**则是前四个指标在资产配置层面的最终呈现。</description>
@@ -117,12 +123,6 @@
       <link>post.html?id=stock-insight-2026-11-26</link>
       <description>持有 | STRUCTURAL | 药明康德、中际旭创、佰维存储领涨 | 模型:华友钴业、厦门钨业、中钨高新</description>
       <pubDate>2026-11-26</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-11-25 | 观望 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-11-25</link>
-      <description>观望 | STRUCTURAL | 金融、消费、人工智能领涨 | 模型:有色金属、新能源、化工</description>
-      <pubDate>2026-11-25</pubDate>
     </item>
   </channel>
 </rss>
