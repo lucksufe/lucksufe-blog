@@ -1,6 +1,6 @@
 (function() {
   var themes = null;
-  var current = localStorage.getItem('theme') || 'dark';
+  var current = localStorage.getItem('theme') || 'light';
 
   function applyTheme(name) {
     if (!themes || !themes[name]) return;
