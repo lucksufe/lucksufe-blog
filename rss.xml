@@ -5,6 +5,12 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>年末年初「8 个高危日」：数据核验</title>
+      <link>post.html?id=年末年初8-个高危日数据核验</link>
+      <description></description>
+      <pubDate>2026-12-10</pubDate>
+    </item>
+    <item>
       <title>Fund Snap × 李大霄"好人股"交叉核对总文档（成长股）</title>
       <link>post.html?id=fund-snap-李大霄好人股交叉核对总文档成长股</link>
       <description>不是推荐，不构成投资建议。</description>
@@ -116,12 +122,6 @@
       <title>量化研判 2026-12-01 | 持有 | STRUCTURAL</title>
       <link>post.html?id=quant-insight-2026-12-01</link>
       <description>持有 | STRUCTURAL | 半导体、人工智能、通信领涨 | 模型:港股、有色金属、新能源</description>
-      <pubDate>2026-12-01</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-01 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-01</link>
-      <description>持有 | STRUCTURAL | 兆易创新、盐湖股份、厦门钨业领涨 | 模型:厦门钨业、赣锋锂业、中钨高新</description>
       <pubDate>2026-12-01</pubDate>
     </item>
   </channel>
