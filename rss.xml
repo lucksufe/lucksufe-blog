@@ -5,6 +5,18 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>量化研判 2026-12-11 | 持有 | STRUCTURAL</title>
+      <link>post.html?id=quant-insight-2026-12-11</link>
+      <description>持有 | STRUCTURAL | 消费、半导体、互联网领涨</description>
+      <pubDate>2026-12-11</pubDate>
+    </item>
+    <item>
+      <title>权重股研判 2026-12-11 | 持有 | STRUCTURAL</title>
+      <link>post.html?id=stock-insight-2026-12-11</link>
+      <description>持有 | STRUCTURAL | 佰维存储、东鹏饮料、新和成领涨 | 模型:中际旭创、新易盛、亨通光电</description>
+      <pubDate>2026-12-11</pubDate>
+    </item>
+    <item>
       <title>量化研判 2026-12-10 | 持有 | STRUCTURAL</title>
       <link>post.html?id=quant-insight-2026-12-10</link>
       <description>持有 | STRUCTURAL | 金融、消费、互联网领涨</description>
@@ -111,18 +123,6 @@
       <link>post.html?id=quant-insight-2026-12-03</link>
       <description>观望 | STRUCTURAL | 人工智能、贵金属、半导体领涨 | 模型:通信、半导体、新能源</description>
       <pubDate>2026-12-03</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-03 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-03</link>
-      <description>持有 | STRUCTURAL | 盐湖股份、同花顺、新易盛领涨 | 模型:天孚通信、澜起科技、厦门钨业</description>
-      <pubDate>2026-12-03</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-12-02 | 观望 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-12-02</link>
-      <description>观望 | STRUCTURAL | 宽基、消费、红利领涨 | 模型:半导体、通信、贵金属</description>
-      <pubDate>2026-12-02</pubDate>
     </item>
   </channel>
 </rss>
