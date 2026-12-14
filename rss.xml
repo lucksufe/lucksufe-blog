@@ -5,6 +5,18 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>量化研判 2026-12-14 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=quant-insight-2026-12-14</link>
+      <description>持有 | UNCERTAIN | 互联网、港股、医药领涨</description>
+      <pubDate>2026-12-14</pubDate>
+    </item>
+    <item>
+      <title>权重股研判 2026-12-14 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=stock-insight-2026-12-14</link>
+      <description>持有 | UNCERTAIN | 盐湖股份、云南白药、汇川技术领涨 | 模型:厦门钨业、洛阳钼业、东方财富</description>
+      <pubDate>2026-12-14</pubDate>
+    </item>
+    <item>
       <title>MACD 柱 × 柱体增减 × DIF 零轴：日 / 周 / 月三周期</title>
       <link>post.html?id=macd-柱-柱体增减-dif-零轴日-周-月三周期</link>
       <description></description>
@@ -111,18 +123,6 @@
       <link>post.html?id=quant-insight-2026-12-07</link>
       <description>观望 | STRUCTURAL | 金融、消费、贵金属领涨</description>
       <pubDate>2026-12-07</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-07 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-07</link>
-      <description>持有 | STRUCTURAL | 盐湖股份、东鹏饮料、宝丰能源领涨 | 模型:中际旭创、新易盛、中天科技</description>
-      <pubDate>2026-12-07</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-12-04 | 观望 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-12-04</link>
-      <description>观望 | STRUCTURAL | 科技、半导体、人工智能领涨 | 模型:通信、新能源、半导体</description>
-      <pubDate>2026-12-04</pubDate>
     </item>
   </channel>
 </rss>

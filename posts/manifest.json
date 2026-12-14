@@ -1,5 +1,31 @@
 [
   {
+    "id": "quant-insight-2026-12-14",
+    "title": "量化研判 2026-12-14 | 持有 | UNCERTAIN",
+    "date": "2026-12-14",
+    "tags": [
+      "股市",
+      "量化",
+      "研判"
+    ],
+    "summary": "持有 | UNCERTAIN | 互联网、港股、医药领涨",
+    "draft": false,
+    "timestamp": 1797257542829
+  },
+  {
+    "id": "stock-insight-2026-12-14",
+    "title": "权重股研判 2026-12-14 | 持有 | UNCERTAIN",
+    "date": "2026-12-14",
+    "tags": [
+      "股市",
+      "量化",
+      "权重股分析"
+    ],
+    "summary": "持有 | UNCERTAIN | 盐湖股份、云南白药、汇川技术领涨 | 模型:厦门钨业、洛阳钼业、东方财富",
+    "draft": false,
+    "timestamp": 1797257542829
+  },
+  {
     "id": "macd-柱-柱体增减-dif-零轴日-周-月三周期",
     "title": "MACD 柱 × 柱体增减 × DIF 零轴：日 / 周 / 月三周期",
     "date": "2026-12-14",
