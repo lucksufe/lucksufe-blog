@@ -5,6 +5,12 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>MACD 柱 × 柱体增减 × DIF 零轴：日 / 周 / 月三周期</title>
+      <link>post.html?id=macd-柱-柱体增减-dif-零轴日-周-月三周期</link>
+      <description></description>
+      <pubDate>2026-12-14</pubDate>
+    </item>
+    <item>
       <title>MACD 柱 × 柱体增减 × DIF 零轴：8 种状态之后的涨跌</title>
       <link>post.html?id=macd-柱-柱体增减-dif-零轴8-种状态之后的涨跌</link>
       <description></description>
@@ -116,12 +122,6 @@
       <title>量化研判 2026-12-04 | 观望 | STRUCTURAL</title>
       <link>post.html?id=quant-insight-2026-12-04</link>
       <description>观望 | STRUCTURAL | 科技、半导体、人工智能领涨 | 模型:通信、新能源、半导体</description>
-      <pubDate>2026-12-04</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-04 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-04</link>
-      <description>持有 | STRUCTURAL | 药明康德、长川科技、贵州茅台领涨 | 模型:亨通光电、中际旭创、中天科技</description>
       <pubDate>2026-12-04</pubDate>
     </item>
   </channel>
