@@ -354,8 +354,18 @@ a:hover {
   width: max-content;
   min-width: 100%;
 }
-.post-content .table-scroll th {
+.post-content table th,
+.post-content table td {
   text-align: left;
+  padding: 6px 12px;
+}
+.post-content table th[align="center"],
+.post-content table td[align="center"] {
+  text-align: center;
+}
+.post-content table th[align="right"],
+.post-content table td[align="right"] {
+  text-align: right;
 }
 
 .post-content p {
