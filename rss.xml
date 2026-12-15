@@ -5,6 +5,12 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>中美经济周期与后市三情景配置</title>
+      <link>post.html?id=中美经济周期与后市三情景配置</link>
+      <description></description>
+      <pubDate>2026-12-15</pubDate>
+    </item>
+    <item>
       <title>量化研判 2026-12-14 | 持有 | UNCERTAIN</title>
       <link>post.html?id=quant-insight-2026-12-14</link>
       <description>持有 | UNCERTAIN | 互联网、港股、医药领涨</description>
@@ -117,12 +123,6 @@
       <link>post.html?id=推绳子之后中国债务周期后期财政直达与投资三层框架</link>
       <description>下面把整段对话整理成一份**一页纸总结**，按“概念—中国定位—政策工具—投资含义”四层收拢。</description>
       <pubDate>2026-12-08</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-12-07 | 观望 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-12-07</link>
-      <description>观望 | STRUCTURAL | 金融、消费、贵金属领涨</description>
-      <pubDate>2026-12-07</pubDate>
     </item>
   </channel>
 </rss>
