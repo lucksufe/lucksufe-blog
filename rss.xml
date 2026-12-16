@@ -5,6 +5,18 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>量化研判 2026-12-16 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=quant-insight-2026-12-16</link>
+      <description>持有 | UNCERTAIN | 小额定投:互联网、人工智能、军工、医药、半导体、宽基、新能源、有色金属、港股、科技、贵金属、通信、金融</description>
+      <pubDate>2026-12-16</pubDate>
+    </item>
+    <item>
+      <title>权重股研判 2026-12-16 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=stock-insight-2026-12-16</link>
+      <description>持有 | UNCERTAIN | 小额买入:万华化学、中信证券、中兴通讯、中国船舶、中国铝业、中天科技、中科创达、中科曙光、中航光电、中航西飞、中航重机、中金公司、中际旭创、亨通光电、兆易创新、兴业证券、厦门钨业、圣泉集团、大华股份、天赐材料、天齐锂业、宁德时代、寒武纪、山西汾酒、广发证券、恒瑞医药、拉卡拉、海天味业、淮北矿业、爱尔眼科、申万宏源、胜宏科技、赣锋锂业 | 模型:广发证券、中金公司、中信证券</description>
+      <pubDate>2026-12-16</pubDate>
+    </item>
+    <item>
       <title>A 股股市周期四阶段划分（2021-12—2026-12）</title>
       <link>post.html?id=a-股股市周期四阶段划分2021-122026-12</link>
       <description>用彼得·奥本海默《周期与财富》（四阶段框架源自其 *The Long Good Buy*，中译另名《金融周期》；2025 年新译《周期与财富》对应 *Any Happy Returns*）的四个股票市场周期阶段——**绝望（Despair）→ 希望（Hope）→ 增长（Growth）→ 乐观（Optimism）**——对 A 股做连续、无时间真空的分段，并解释为什么本轮周期被压缩得这么厉害。</description>
@@ -111,18 +123,6 @@
       <link>post.html?id=stock-insight-2026-12-09</link>
       <description>持有 | STRUCTURAL | 盐湖股份、澜起科技、中微公司领涨 | 模型:天孚通信、澜起科技、厦门钨业</description>
       <pubDate>2026-12-09</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-12-08 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-12-08</link>
-      <description>持有 | STRUCTURAL | 消费、科技、医药领涨</description>
-      <pubDate>2026-12-08</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-08 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-08</link>
-      <description>持有 | STRUCTURAL | 兆易创新、盐湖股份、中钨高新领涨 | 模型:中际旭创、新易盛、亨通光电</description>
-      <pubDate>2026-12-08</pubDate>
     </item>
   </channel>
 </rss>
