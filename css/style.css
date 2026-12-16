@@ -56,6 +56,13 @@ a:hover {
   padding: 0 24px;
 }
 
+/* Widen the reading area on wide screens (post pages only) */
+@media (min-width: 1024px) {
+  .post-page .container {
+    max-width: 1160px;
+  }
+}
+
 /* ===== Header ===== */
 .site-header {
   display: flex;
@@ -349,15 +356,17 @@ a:hover {
 .post-content .table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  margin: 1.2em 0;
 }
 .post-content .table-scroll table {
-  width: max-content;
-  min-width: 100%;
+  width: 100%;
 }
 .post-content table th,
 .post-content table td {
   text-align: left;
   padding: 6px 12px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
 }
 .post-content table th[align="center"],
 .post-content table td[align="center"] {

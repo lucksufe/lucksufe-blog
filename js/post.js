@@ -113,6 +113,13 @@
     contentEl.innerHTML = html;
 
     contentEl.querySelectorAll('table').forEach(function(tbl) {
+      // Give the table enough min-width to avoid crushing columns on small
+      // screens; on wide screens it fills the container and wraps cells.
+      var firstRow = tbl.querySelector('tr');
+      var cols = firstRow ? firstRow.children.length : 0;
+      if (cols > 0) {
+        tbl.style.minWidth = Math.min(cols * 120, 900) + 'px';
+      }
       var wrapper = document.createElement('div');
       wrapper.className = 'table-scroll';
       tbl.parentNode.insertBefore(wrapper, tbl);
