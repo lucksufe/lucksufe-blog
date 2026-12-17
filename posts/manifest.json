@@ -1,5 +1,31 @@
 [
   {
+    "id": "quant-insight-2026-12-17",
+    "title": "量化研判 2026-12-17 | 观望 | UNCERTAIN",
+    "date": "2026-12-17",
+    "tags": [
+      "股市",
+      "量化",
+      "研判"
+    ],
+    "summary": "观望 | UNCERTAIN",
+    "draft": false,
+    "timestamp": 1797516764554
+  },
+  {
+    "id": "stock-insight-2026-12-17",
+    "title": "权重股研判 2026-12-17 | 加仓 | UNCERTAIN",
+    "date": "2026-12-17",
+    "tags": [
+      "股市",
+      "量化",
+      "权重股分析"
+    ],
+    "summary": "加仓 | UNCERTAIN | 大额买入:中国平安、中航沈飞、光启技术、同花顺、国泰海通、寒武纪、恒瑞医药 | 小额买入:东方财富、东材科技、中信证券、中微公司、中谷物流、中远海控、五粮液、北方稀土、厦门钨业、大族激光、天赐材料、宁德时代、洛阳钼业、海大集团、科大讯飞、航发动力、西部矿业、贵州茅台、赣锋锂业、迈瑞医疗 | 模型:东方财富、洛阳钼业、国泰海通",
+    "draft": false,
+    "timestamp": 1797516764554
+  },
+  {
     "id": "reminiscences-of-a-stock-operator",
     "title": "REMINISCENCES OF A STOCK OPERATOR",
     "date": "2026-12-17",
