@@ -5,6 +5,18 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>量化研判 2026-12-21 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=quant-insight-2026-12-21</link>
+      <description>持有 | UNCERTAIN | 小额定投:互联网、人工智能、军工、医药、半导体、宽基、新能源、有色金属、消费、红利、贵金属、通信、金融</description>
+      <pubDate>2026-12-21</pubDate>
+    </item>
+    <item>
+      <title>权重股研判 2026-12-21 | 持有 | UNCERTAIN</title>
+      <link>post.html?id=stock-insight-2026-12-21</link>
+      <description>持有 | UNCERTAIN | 小额买入:东吴证券、东鹏饮料、中信证券、中国动力、中国船舶、中天科技、中科创达、中航西飞、中金公司、中钨高新、云南白药、五粮液、伊利股份、佰维存储、兆易创新、光启技术、兴业证券、北方华创、华友钴业、圣泉集团、复星医药、天赐材料、天齐锂业、宁德时代、工业富联、巨化股份、广发证券、招商证券、海大集团、澜起科技、盐湖股份、联影医疗、胜宏科技、芯原股份、贵州茅台、赣锋锂业 | 模型:招商证券、广发证券、中金公司</description>
+      <pubDate>2026-12-21</pubDate>
+    </item>
+    <item>
       <title>量化研判 2026-12-18 | 持有 | UNCERTAIN</title>
       <link>post.html?id=quant-insight-2026-12-18</link>
       <description>持有 | UNCERTAIN | 小额定投:互联网、人工智能、军工、化工、医药、半导体、宽基、新能源、有色金属、消费、港股、科技、贵金属、通信、金融</description>
@@ -111,18 +123,6 @@
       <link>post.html?id=stock-insight-2026-12-11</link>
       <description>持有 | STRUCTURAL | 佰维存储、东鹏饮料、新和成领涨 | 模型:中际旭创、新易盛、亨通光电</description>
       <pubDate>2026-12-11</pubDate>
-    </item>
-    <item>
-      <title>量化研判 2026-12-10 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=quant-insight-2026-12-10</link>
-      <description>持有 | STRUCTURAL | 金融、消费、互联网领涨</description>
-      <pubDate>2026-12-10</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-10 | 持有 | STRUCTURAL</title>
-      <link>post.html?id=stock-insight-2026-12-10</link>
-      <description>持有 | STRUCTURAL | 天赐材料、中微公司、同花顺领涨 | 模型:天孚通信、澜起科技、厦门钨业</description>
-      <pubDate>2026-12-10</pubDate>
     </item>
   </channel>
 </rss>
