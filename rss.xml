@@ -5,6 +5,18 @@
     <link>index.html</link>
     <description>~/blog RSS Feed</description>
     <item>
+      <title>量化研判 2026-12-25 | 加仓 | UNCERTAIN</title>
+      <link>post.html?id=quant-insight-2026-12-25</link>
+      <description>加仓 | UNCERTAIN | 大额定投:人工智能、半导体、宽基、通信 | 小额定投:互联网、军工、化工、医药、新能源、有色金属、机器人、消费、港股、贵金属、金融</description>
+      <pubDate>2026-12-25</pubDate>
+    </item>
+    <item>
+      <title>权重股研判 2026-12-25 | 加仓 | UNCERTAIN</title>
+      <link>post.html?id=stock-insight-2026-12-25</link>
+      <description>加仓 | UNCERTAIN | 大额买入:中天科技、中微公司、中科曙光、亨通光电、亿纬锂能、佰维存储、兆易创新、光启技术、多氟多、工业富联、新易盛、源杰科技、澜起科技、芯原股份、阳光电源 | 小额买入:东吴证券、东方证券、东鹏饮料、中信证券、中兴通讯、中国船舶、中科创达、中航机载、中航西飞、中航重机、云南白药、兴业证券、北方稀土、厦门钨业、复星医药、大华股份、天赐材料、天齐锂业、宁德时代、山煤国际、招商证券、海大集团、申万宏源、盐湖股份、紫金矿业、联影医疗、西部矿业、金山办公 | 模型:招商证券、紫金矿业、亿纬锂能</description>
+      <pubDate>2026-12-25</pubDate>
+    </item>
+    <item>
       <title>量化研判 2026-12-24 | 观望 | UNCERTAIN</title>
       <link>post.html?id=quant-insight-2026-12-24</link>
       <description>观望 | UNCERTAIN</description>
@@ -110,18 +122,6 @@
       <title>量化研判 2026-12-15 | 观望 | UNCERTAIN</title>
       <link>post.html?id=quant-insight-2026-12-15</link>
       <description>观望 | UNCERTAIN | 消费、化工、人工智能领涨</description>
-      <pubDate>2026-12-15</pubDate>
-    </item>
-    <item>
-      <title>权重股研判 2026-12-15 | 持有 | UNCERTAIN</title>
-      <link>post.html?id=stock-insight-2026-12-15</link>
-      <description>持有 | UNCERTAIN | 中微公司、新易盛、澜起科技领涨 | 模型:东方财富、洛阳钼业、厦门钨业</description>
-      <pubDate>2026-12-15</pubDate>
-    </item>
-    <item>
-      <title>中美经济周期与后市三情景配置</title>
-      <link>post.html?id=中美经济周期与后市三情景配置</link>
-      <description></description>
       <pubDate>2026-12-15</pubDate>
     </item>
   </channel>
